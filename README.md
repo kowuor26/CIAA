@@ -13,7 +13,29 @@ insurance agents across Kenya's Coast Region.
 To build a united, professional and financially
 empowered insurance agency community.
 
-## Our MissionCIAA will focus on:
+## Our MissionCIAA will focus on:## CIAA Agent Pro
+
+CIAA Agent Pro is a proposed digital initiative designed to empower insurance agents through technology.
+
+### Key Features
+
+- Agent registration and profiles.
+- Professional networking.
+- Insurance business support.
+- Training and learning resources.
+- Business performance tracking.
+- Industry news and updates.
+- Member communication.
+- Digital opportunities and partnerships.
+
+### Access Model
+
+The platform intends to provide two access levels:
+
+- Limited access for registered members.
+- Limited access for authorized external users.
+
+CIAA Agent Pro will be developed progressively, with security, privacy and responsible data management as priorities.
 
 - Connecting insurance agents across the Coast Region.
 - Promoting professional development and training.
