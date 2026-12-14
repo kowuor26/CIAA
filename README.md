@@ -13,7 +13,14 @@ insurance agents across Kenya's Coast Region.
 To build a united, professional and financially
 empowered insurance agency community.
 
-## Our Mission
+## Our MissionCIAA will focus on:
+
+- Connecting insurance agents across the Coast Region.
+- Promoting professional development and training.
+- Encouraging networking and cooperation.
+- Promoting ethical conduct and accountability.
+- Creating business and wealth-building opportunities.
+- Supporting members through shared knowledge and resources.
 
 To promote professional growth, networking,
 cooperation, accountability and wealth creation
