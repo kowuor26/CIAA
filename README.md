@@ -28,4 +28,16 @@ among insurance agents.
 
 ## Project
 
-CIAA Agent Pro – Digital Platform
+CIAA Agent Pro – Digital Platform## Membership
+
+CIAA membership is intended for insurance agents operating across Kenya's Coast Region.
+
+The association will promote:
+
+- Unity among insurance agents.
+- Professional networking and collaboration.
+- Knowledge sharing and training.
+- Ethical standards and accountability.
+- Equal opportunities for members.
+
+Membership eligibility, categories, rights and obligations will be guided by the association's constitution and approved policies.
