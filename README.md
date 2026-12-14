@@ -79,4 +79,17 @@ CIAA will promote responsible financial management and long-term sustainability 
 
 All association funds shall be managed transparently, with proper records, accountability and financial reporting.
 
-The association will prioritize financial sustainability and the interests of its members.
+The association will prioritize financial sustainability and the interests of its members.## Technology and Digital Transformation
+
+CIAA recognizes technology as a key driver of growth, efficiency and competitiveness in the insurance industry.
+
+The association will promote:
+
+- Digital networking among members.
+- Technology-driven insurance business development.
+- Digital learning and professional training.
+- Information sharing and communication platforms.
+- Innovation and adoption of modern insurance technologies.
+- Digital tools to improve agent productivity.
+
+CIAA aims to empower insurance agents to compete effectively in an evolving digital insurance environment.
