@@ -1,5 +1,7 @@
 # # CIAA – Coast Insurance Agents Association
+CIAA aims to establish a strong professional network for insurance agents across Kenya's Coast Region through networking, professional development, collaboration, accountability and financial empowerment.
 
+The association will promote ethical practices, knowledge sharing, business growth and opportunities for its members.
 ## About CIAA
 
 CIAA is an independent professional network
