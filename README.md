@@ -121,4 +121,19 @@ Members shall be encouraged to:
 - Promote fair competition and professional cooperation.
 - Maintain high standards of professional conduct.
 
-CIAA will encourage accountability and responsible business practices among its members.
+CIAA will encourage accountability and responsible business practices among its members.## Training, Education and Professional Development
+
+CIAA is committed to strengthening the knowledge, skills and professional capabilities of insurance agents.
+
+The association will promote:
+
+- Continuous professional development.
+- Insurance product knowledge and understanding.
+- Sales and marketing skills.
+- Customer service and client relationship management.
+- Leadership and entrepreneurship training.
+- Digital skills and technology adoption.
+- Mentorship and experience sharing.
+- Industry seminars, workshops and networking events.
+
+CIAA aims to build knowledgeable, competent and competitive insurance professionals across Kenya's Coast Region.
