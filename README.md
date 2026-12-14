@@ -67,4 +67,16 @@ The constitution will provide for:
 - Meetings and decision-making.
 - Amendments and dissolution.
 
-CIAA will pursue the appropriate registration and regulatory requirements under the applicable laws of Kenya.
+CIAA will pursue the appropriate registration and regulatory requirements under the applicable laws of Kenya.## Financial Management and Sustainability
+
+CIAA will promote responsible financial management and long-term sustainability through:
+
+- Affordable annual membership subscriptions.
+- Voluntary contributions and donations.
+- Partnerships and sponsorships.
+- Approved fundraising initiatives.
+- Training and professional development activities.
+
+All association funds shall be managed transparently, with proper records, accountability and financial reporting.
+
+The association will prioritize financial sustainability and the interests of its members.
