@@ -40,4 +40,16 @@ The association will promote:
 - Ethical standards and accountability.
 - Equal opportunities for members.
 
-Membership eligibility, categories, rights and obligations will be guided by the association's constitution and approved policies.
+Membership eligibility, categories, rights and obligations will be guided by the association's constitution and approved policies.## Leadership and Governance
+
+CIAA shall be guided by transparent, accountable and democratic leadership.
+
+The association intends to establish leadership structures that promote:
+
+- Responsible decision-making.
+- Member participation.
+- Transparency and accountability.
+- Effective coordination.
+- Protection of members' interests.
+
+The leadership structure, election procedures, roles and responsibilities shall be defined in the CIAA Constitution.
