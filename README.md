@@ -52,4 +52,19 @@ The association intends to establish leadership structures that promote:
 - Effective coordination.
 - Protection of members' interests.
 
-The leadership structure, election procedures, roles and responsibilities shall be defined in the CIAA Constitution.
+The leadership structure, election procedures, roles and responsibilities shall be defined in the CIAA Constitution.## Constitution and Legal Framework
+
+CIAA intends to operate under a formal constitution that will guide its establishment, administration and activities.
+
+The constitution will provide for:
+
+- Association objectives and mandate.
+- Membership qualifications and categories.
+- Leadership structures and elections.
+- Members' rights and responsibilities.
+- Financial management and accountability.
+- Dispute resolution procedures.
+- Meetings and decision-making.
+- Amendments and dissolution.
+
+CIAA will pursue the appropriate registration and regulatory requirements under the applicable laws of Kenya.
