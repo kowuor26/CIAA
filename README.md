@@ -106,4 +106,19 @@ Potential partners include:
 - Development partners and sponsors.
 - Other professional associations.
 
-CIAA will encourage mutually beneficial partnerships that promote professional development, innovation, business opportunities and financial empowerment for members.
+CIAA will encourage mutually beneficial partnerships that promote professional development, innovation, business opportunities and financial empowerment for members.## Code of Ethics and Professional Conduct
+
+CIAA shall promote integrity, professionalism and ethical conduct among insurance agents.
+
+Members shall be encouraged to:
+
+- Act honestly and transparently.
+- Protect clients' interests and confidential information.
+- Provide accurate insurance information.
+- Avoid misrepresentation and fraudulent practices.
+- Respect clients, colleagues and industry stakeholders.
+- Observe applicable laws and regulatory requirements.
+- Promote fair competition and professional cooperation.
+- Maintain high standards of professional conduct.
+
+CIAA will encourage accountability and responsible business practices among its members.
