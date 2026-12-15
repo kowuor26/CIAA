@@ -18,7 +18,54 @@ Build a professional digital platform for insurance agents across Kenya's Coast 
 3. Agent directory.
 4. Training and learning centre.
 5. Insurance industry news.
-6. Business networking.
+6. Business networking.# CIAA AGENT PRO
+## Agent Registration System
+
+### 1. Registration Details
+- Full Name
+- National ID Number
+- Phone Number
+- Email Address
+- County
+- Town
+- Insurance Company
+- Insurance Agency
+- Years of Experience
+
+### 2. Professional Verification
+- Insurance agent licence details
+- Licence status
+- Verification documents
+- Verification approval by CIAA administrator
+
+### 3. Membership
+- Membership application
+- Membership status
+- Membership category
+- Annual membership renewal
+
+### 4. Access Levels
+- Public visitor: Limited access
+- Registered agent: Member access
+- Verified agent: Full professional access
+- Administrator: Management access
+
+### 5. Privacy and Security
+- Protect member information.
+- Restrict access to sensitive records.
+- Obtain consent before collecting personal information.
+- Verify professional credentials before approval.
+
+### 6. Registration Workflow
+1. Agent submits application.
+2. System records application.
+3. Administrator reviews details.
+4. Professional credentials are verified.
+5. Application is approved or declined.
+6. Agent receives registration status.
+
+## CIAA MISSION
+United Agents. Stronger Businesses. Financially Empowered Futures.
 7. Opportunities and announcements.
 8. Member communication.
 9. Administration dashboard.
