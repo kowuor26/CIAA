@@ -158,4 +158,22 @@ The association will promote:
 - Mentorship and experience sharing.
 - Industry seminars, workshops and networking events.
 
-CIAA aims to build knowledgeable, competent and competitive insurance professionals across Kenya's Coast Region.
+CIAA aims to build knowledgeable, competent and competitive insurance professionals across Kenya's Coast Region.## CIAA Agent Pro
+
+CIAA Agent Pro is a professional digital platform designed to support insurance agents across Kenya's Coast Region.
+
+### Core Features
+- Agent registration and profiles
+- Professional networking
+- Insurance business development
+- Training and professional growth
+- Agent performance tracking
+- Business opportunities
+
+### Access Model
+Both limited access options:
+- Agents
+- Administrators
+
+### Vision
+To empower insurance agents through technology, collaboration and professional development.
