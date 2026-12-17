@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CIAA Events</title>
+<style>
+body{font-family:Arial;background:#f1f5f9;margin:0;color:#17334a}
+header{background:#123b59;color:white;text-align:center;padding:25px}
+main{max-width:700px;margin:auto;padding:20px}
+.card{background:white;padding:20px;margin:15px 0;border-radius:10px}
+input,textarea,button{width:100%;padding:12px;margin:8px 0;box-sizing:border-box}
+button{background:#123b59;color:white;border:0;border-radius:5px}
+.event{border-bottom:1px solid #ddd;padding:12px 0}
+</style>
+</head>
+<body>
+<header>
+<h1>CIAA</h1>
+<p>Events & Meetings</p>
+</header>
+<main>
+<div class="card">
+<h2>Upcoming Events</h2>
+<div id="events">No events announced yet.</div>
+</div>
+<div class="card">
+<h2>Add an Event</h2>
+<form id="eventForm">
+<input id="title" placeholder="Event title" required>
+<input id="date" type="date" required>
+<input id="venue" placeholder="Venue" required>
+<textarea id="description" placeholder="Event description"></textarea>
+<button type="submit">Add Event</button>
+</form>
+</div>
+</main>
+<script>
+let data=JSON.parse(localStorage.getItem('ciaaEvents')||'[]');
+const list=document.getElementById('events');
+function show(){
+list.innerHTML='';
+if(!data.length){list.textContent='No events announced yet.';return;}
+data.forEach(e=>{
+const div=document.createElement('div');
+div.className='event';
+const h=document.createElement('h3');
+h.textContent=e.title;
+const p=document.createElement('p');
+p.textContent=e.date+' | '+e.venue;
+const d=document.createElement('p');
+d.textContent=e.description;
+div.append(h,p,d);
+list.appendChild(div);
+});
+}
+document.getElementById('eventForm').addEventListener('submit',e=>{
+e.preventDefault();
+data.push({
+title:document.getElementById('title').value,
+date:document.getElementById('date').value,
+venue:document.getElementById('venue').value,
+description:document.getElementById('description').value
+});
+localStorage.setItem('ciaaEvents',JSON.stringify(data));
+e.target.reset();
+show();
+});
+show();
+</script>
+</body>
+</html>
