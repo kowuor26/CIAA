@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CIAA Membership Management</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f2f5f8;margin:0;color:#183047}
+header{background:#123b59;color:white;padding:25px;text-align:center}
+main{padding:20px;max-width:700px;margin:auto}
+.card{background:white;padding:20px;margin:15px 0;border-radius:10px}
+input,select,button{width:100%;padding:12px;margin:8px 0;box-sizing:border-box}
+button{background:#123b59;color:white;border:0;border-radius:5px}
+h2{color:#123b59}
+</style>
+</head>
+<body>
+<header>
+<h1>CIAA</h1>
+<p>Coast Insurance Agents Association</p>
+<p>Membership Management</p>
+</header>
+<main>
+<div class="card">
+<h2>Member Registration</h2>
+<form id="memberForm">
+<input id="name" placeholder="Full Name" required>
+<input id="phone" placeholder="Phone Number" required>
+<input id="email" type="email" placeholder="Email Address">
+<input id="county" placeholder="County / Town" required>
+<input id="company" placeholder="Insurance Company">
+<input id="license" placeholder="Agent Licence Number">
+<select id="category">
+<option value="">Insurance Category</option>
+<option>Life Insurance</option>
+<option>General Insurance</option>
+<option>Both</option>
+</select>
+<button type="submit">Register Member</button>
+</form>
+</div>
+<div class="card">
+<h2>Membership Records</h2>
+<div id="records">No members registered yet.</div>
+</div>
+</main>
+<script>
+const form=document.getElementById('memberForm');
+const records=document.getElementById('records');
+let members=JSON.parse(localStorage.getItem('ciaaMembers')||'[]');
+function display(){
+records.innerHTML='';
+members.forEach((m,i)=>{
+const div=document.createElement('p');
+div.textContent=(i+1)+'. '+m.name+' — '+m.phone+' — '+m.status;
+records.appendChild(div);
+});
+if(!members.length) records.textContent='No members registered yet.';
+}
+form.addEventListener('submit',function(e){
+e.preventDefault();
+members.push({
+name:document.getElementById('name').value,
+phone:document.getElementById('phone').value,
+email:document.getElementById('email').value,
+county:document.getElementById('county').value,
+company:document.getElementById('company').value,
+license:document.getElementById('license').value,
+category:document.getElementById('category').value,
+status:'Pending Approval'
+});
+localStorage.setItem('ciaaMembers',JSON.stringify(members));
+form.reset();
+display();
+alert('Registration received!');
+});
+display();
+</script>
+</body>
+</html>
