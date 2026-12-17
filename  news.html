@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CIAA Insurance News</title>
+<style>
+body{font-family:Arial;background:#f1f5f9;margin:0;color:#17334a}
+header{background:#123b59;color:white;text-align:center;padding:25px}
+main{max-width:750px;margin:auto;padding:20px}
+.card{background:white;padding:20px;margin:15px 0;border-radius:10px}
+input,textarea,button{width:100%;padding:12px;margin:8px 0;box-sizing:border-box}
+button{background:#123b59;color:white;border:0;border-radius:5px}
+.article{padding:15px 0;border-bottom:1px solid #ddd}
+small{color:#667}
+</style>
+</head>
+<body>
+<header>
+<h1>CIAA</h1>
+<p>Insurance News & Industry Updates</p>
+</header>
+<main>
+<div class="card">
+<h2>Latest Updates</h2>
+<div id="news">No news published yet.</div>
+</div>
+<div class="card">
+<h2>Publish News</h2>
+<form id="newsForm">
+<input id="title" placeholder="News headline" required>
+<input id="date" type="date" required>
+<textarea id="content" placeholder="Write your news or announcement" required></textarea>
+<button type="submit">Publish Update</button>
+</form>
+</div>
+</main>
+<script>
+let articles=JSON.parse(localStorage.getItem('ciaaNews')||'[]');
+const list=document.getElementById('news');
+function display(){
+list.innerHTML='';
+if(!articles.length){list.textContent='No news published yet.';return;}
+articles.forEach(a=>{
+const div=document.createElement('div');
+div.className='article';
+const h=document.createElement('h3');
+h.textContent=a.title;
+const date=document.createElement('small');
+date.textContent=a.date;
+const p=document.createElement('p');
+p.textContent=a.content;
+div.append(h,date,p);
+list.appendChild(div);
+});
+}
+document.getElementById('newsForm').addEventListener('submit',e=>{
+e.preventDefault();
+articles.unshift({
+title:document.getElementById('title').value,
+date:document.getElementById('date').value,
+content:document.getElementById('content').value
+});
+localStorage.setItem('ciaaNews',JSON.stringify(articles));
+e.target.reset();
+display();
+});
+display();
+</script>
+</body>
+</html>
