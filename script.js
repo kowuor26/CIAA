@@ -80,3 +80,5 @@ function showReminders() {
 function showProgress() {
   alert("CIAA Agent Pro: Track your progress");
 }
+// CIAA Agent Pro
+console.log("CIAA Agent Pro is running!");
