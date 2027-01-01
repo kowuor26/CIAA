@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CIAA Agent Registration</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>CIAA Agent Pro</h1>
+  <p>Agent Registration</p>
+</header>
+
+<main>
+  <section>
+    <h2>Join CIAA</h2>
+    <p>Register as an insurance agent.</p>
+
+    <form action="mailto:powuor639@gmail.com"
+          method="post"
+          enctype="text/plain">
+
+      <label>Full Name</label>
+      <input type="text" name="Full Name" required>
+
+      <label>Phone Number</label>
+      <input type="tel" name="Phone Number" required>
+
+      <label>Email Address</label>
+      <input type="email" name="Email" required>
+
+      <label>Insurance Company</label>
+      <input type="text" name="Insurance Company" required>
+
+      <button type="submit">Submit Registration</button>
+    </form>
+  </section>
+  <p><a href="index.html">Back to CIAA Homepage</a></p>
+</main>
+
+</body>
+</html>
